@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "com.elortbort.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"ClientWorldMixin",
+		"FogRendererMixin",
+		"HeldItemRendererMixin",
+		"InGameHudMixin",
+		"LivingEntityMixin",
+		"SkyRenderingMixin"
+	],
+	"injectors": { "defaultRequire": 1 },
+	"overwrites": { "requireAnnotations": true }
+}
